@@ -24,7 +24,7 @@ try {
   if (args.length === 0 || (args.length === 1 && args[0] === '--help')) {
     console.log('用法  node bin/townlink.mjs [--db 数据库] [--at UTC] 命令 < request.json');
     for (const [command, description] of Object.entries(usage)) {
-      console.log('  ' + command.padEnd(19) + description);
+      console.log('  ' + command.padEnd(20) + description);
     }
   } else {
     const options = parse(args);
